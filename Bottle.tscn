@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://xoa8vkfm73fm"]
+
+[ext_resource type="Script" uid="uid://btiww7l74d4wn" path="res://bottle.gd" id="1_m5308"]
+
+[node name="TextureButton" type="TextureButton" unique_id=1022694679]
+offset_right = 40.0
+offset_bottom = 40.0
+action_mode = 0
+script = ExtResource("1_m5308")
